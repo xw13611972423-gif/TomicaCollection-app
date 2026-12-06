@@ -291,7 +291,7 @@ function createStyles(theme, glass) {
       paddingHorizontal: 16, paddingVertical: 14,
       borderBottomWidth: StyleSheet.hairlineWidth,
     },
-    title: { fontSize: 17, fontWeight: '600', color: theme.text },
+    title: { fontSize: 17, fontWeight: '700', color: theme.text },
     cancel: { fontSize: 15, color: theme.text2 },
     save: { fontSize: 15, color: theme.accent, fontWeight: '600' },
     body: { padding: 16, paddingBottom: 40 },
