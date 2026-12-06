@@ -162,7 +162,7 @@ function createStyles(theme, glass) {
     gearBtn: {
       width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center',
     },
-    title: { flex: 1, fontSize: 22, fontWeight: '700', color: theme.text, marginLeft: 12 },
+    title: { flex: 1, fontSize: 22, fontWeight: '800', color: theme.text, marginLeft: 12, letterSpacing: 0.5 },
     addBtn: { paddingHorizontal: 16, paddingVertical: 9, borderRadius: 22, backgroundColor: theme.accent },
     addBtnText: { color: '#fff', fontWeight: '600', fontSize: 15 },
     search: {
@@ -183,7 +183,7 @@ function createStyles(theme, glass) {
     emptyWrap: { flex: 1, alignItems: 'center', justifyContent: 'center', padding: 32 },
     emptyIcon: { fontSize: 60, marginBottom: 12 },
     emptyImage: { width: 140, height: 140, marginBottom: 12, borderRadius: 20 },
-    emptyTitle: { fontSize: 18, fontWeight: '600', color: theme.text },
+    emptyTitle: { fontSize: 18, fontWeight: '700', color: theme.text, letterSpacing: 0.3 },
     emptySub: { fontSize: 14, color: theme.text3, marginTop: 6, textAlign: 'center' },
   });
 }
