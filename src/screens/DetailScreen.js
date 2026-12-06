@@ -128,7 +128,7 @@ function createStyles(theme, glass) {
       paddingHorizontal: 16, paddingVertical: 12,
       borderBottomWidth: StyleSheet.hairlineWidth,
     },
-    title: { fontSize: 17, fontWeight: '600', color: theme.text, flex: 1, textAlign: 'center', marginHorizontal: 8 },
+    title: { fontSize: 17, fontWeight: '700', color: theme.text, flex: 1, textAlign: 'center', marginHorizontal: 8 },
     back: { fontSize: 15, color: theme.accent },
     headerActions: { flexDirection: 'row', alignItems: 'center' },
     edit: { fontSize: 15, color: theme.accent, fontWeight: '600' },
@@ -144,7 +144,7 @@ function createStyles(theme, glass) {
     infoCard: { padding: 16, marginTop: 16, borderWidth: 1, borderColor: theme.border },
     infoCardWide: { flex: 1, marginTop: 0, marginLeft: 16 },
     modelRow: { flexDirection: 'row', alignItems: 'center', flexWrap: 'wrap' },
-    modelName: { fontSize: 20, fontWeight: '700', color: theme.text },
+    modelName: { fontSize: 21, fontWeight: '800', color: theme.text, letterSpacing: 0.4 },
     number: {
       marginLeft: 10, fontSize: 13, color: theme.accent, fontWeight: '600',
       backgroundColor: theme.accentSoft, paddingHorizontal: 8, paddingVertical: 3, borderRadius: 10,
