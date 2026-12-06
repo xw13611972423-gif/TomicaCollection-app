@@ -106,7 +106,7 @@ export default function SettingsScreen({ onBack }) {
           ) : null}
         </View>
 
-        <Text style={s.about}>多美卡收藏 · v2.1.0beta</Text>
+        <Text style={s.about}>多美卡收藏 · v2.2.0beta</Text>
       </ScrollView>
     </View>
   );
@@ -120,7 +120,7 @@ function createStyles(theme, glass) {
       paddingHorizontal: 16, paddingVertical: 14,
       borderBottomWidth: StyleSheet.hairlineWidth,
     },
-    title: { fontSize: 17, fontWeight: '600', color: theme.text },
+    title: { fontSize: 17, fontWeight: '700', color: theme.text },
     back: { fontSize: 15, color: theme.accent },
     headerSpacer: { width: 48 },
     body: { padding: 16, paddingBottom: 40 },
